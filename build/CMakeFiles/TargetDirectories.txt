@@ -1,0 +1,15 @@
+/Users/picsartacademy/Documents/Projects/fast_allocators/build/CMakeFiles/test.dir
+/Users/picsartacademy/Documents/Projects/fast_allocators/build/CMakeFiles/edit_cache.dir
+/Users/picsartacademy/Documents/Projects/fast_allocators/build/CMakeFiles/rebuild_cache.dir
+/Users/picsartacademy/Documents/Projects/fast_allocators/build/src/CMakeFiles/fast_memory_allocator.dir
+/Users/picsartacademy/Documents/Projects/fast_allocators/build/src/CMakeFiles/test.dir
+/Users/picsartacademy/Documents/Projects/fast_allocators/build/src/CMakeFiles/edit_cache.dir
+/Users/picsartacademy/Documents/Projects/fast_allocators/build/src/CMakeFiles/rebuild_cache.dir
+/Users/picsartacademy/Documents/Projects/fast_allocators/build/tests/CMakeFiles/all_tests.dir
+/Users/picsartacademy/Documents/Projects/fast_allocators/build/tests/CMakeFiles/test.dir
+/Users/picsartacademy/Documents/Projects/fast_allocators/build/tests/CMakeFiles/edit_cache.dir
+/Users/picsartacademy/Documents/Projects/fast_allocators/build/tests/CMakeFiles/rebuild_cache.dir
+/Users/picsartacademy/Documents/Projects/fast_allocators/build/examples/CMakeFiles/example_usage.dir
+/Users/picsartacademy/Documents/Projects/fast_allocators/build/examples/CMakeFiles/test.dir
+/Users/picsartacademy/Documents/Projects/fast_allocators/build/examples/CMakeFiles/edit_cache.dir
+/Users/picsartacademy/Documents/Projects/fast_allocators/build/examples/CMakeFiles/rebuild_cache.dir

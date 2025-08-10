@@ -1,6 +1,6 @@
 add_library(fast_memory_allocator
     MemoryPool.cpp
-    # ArenaAllocator.cpp
+    ArenaAllocator.cpp
     # CustomAllocator.cpp
 )
 

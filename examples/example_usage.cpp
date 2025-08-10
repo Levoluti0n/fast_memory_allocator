@@ -1,7 +1,9 @@
 #include <iostream>
 #include "MemoryPool.hpp"
+#include "ArenaAllocator.hpp"
 
 using namespace mempool;
+using namespace mema;
 int main() {
     MemoryPool pool(128, 5, 16);
 

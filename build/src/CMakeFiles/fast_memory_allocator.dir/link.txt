@@ -1,0 +1,2 @@
+/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ar qc libfast_memory_allocator.a CMakeFiles/fast_memory_allocator.dir/MemoryPool.cpp.o CMakeFiles/fast_memory_allocator.dir/ArenaAllocator.cpp.o
+/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ranlib libfast_memory_allocator.a
